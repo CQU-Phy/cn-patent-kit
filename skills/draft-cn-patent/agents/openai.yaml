@@ -1,0 +1,8 @@
+interface:
+  display_name: "中国专利交底成稿"
+  short_description: "根据交底书及插图生成发明或实用新型申请正文、Word 分册和 XML 包"
+  default_prompt: "请用 $draft-cn-patent 根据所附交底书和插图生成中国专利申请正文、Word 和 XML 包，核对每项依据并单列需要确认的问题。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
